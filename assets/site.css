@@ -246,6 +246,7 @@ h2 { font-size: clamp(30px, 4vw, 44px); letter-spacing: -.025em; line-height: 1.
 footer { position: relative; border-top: 1px solid var(--line); padding: 36px 0; color: var(--muted); font-size: 14px; }
 footer .wrap { display: flex; gap: 20px; justify-content: space-between; flex-wrap: wrap; align-items: center; }
 footer a { color: var(--muted); }
+@media (min-width: 721px) { footer { font-size: clamp(10px, calc((100vw - 48px) / 70), 14px); } footer .wrap { flex-wrap: nowrap; gap: 16px; } footer .wrap > div { white-space: nowrap; } }
 
 @media (max-width: 900px) {
   .modules, .features, .download .cards { grid-template-columns: 1fr; }
