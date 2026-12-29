@@ -319,3 +319,13 @@ footer::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; 
 .langmenu .tick { margin-left: auto; width: 18px; height: 18px; color: var(--accent); fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 @keyframes langin { from { opacity: 0; transform: translateY(-4px); } }
 @media (prefers-reduced-motion: reduce) { .langmenu { animation: none; } .langpick .chev { transition: none; } }
+
+.langs-open { padding: 0; border: 0; background: none; font: inherit; color: var(--accent); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.alllangs { width: min(760px, calc(100vw - 32px)); max-height: min(680px, calc(100vh - 48px)); margin: auto; padding: 20px 24px 24px; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+.alllangs::backdrop { background: rgba(15, 23, 42, .45); }
+.alllangs-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; font-size: 17px; }
+.alllangs-head button { width: 40px; height: 40px; border: 0; border-radius: 10px; background: none; color: var(--muted); font-size: 24px; line-height: 1; cursor: pointer; }
+.alllangs-head button:hover { color: var(--text); background: var(--bg-soft); }
+.alllangs ul { columns: 4 135px; column-gap: 20px; margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.9; }
+.alllangs li { break-inside: avoid; text-align: start; }
+.alllangs li[dir="rtl"] { direction: ltr; unicode-bidi: plaintext; text-align: left; }
